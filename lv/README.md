@@ -18,8 +18,8 @@ The CC BY-SA licence asks that the files used and the files made from them be av
 
 | file | bytes | sha256 | what it is |
 |---|---|---|---|
-| `tagsag-lv.txt.part1.gz` | 13033983 | `f85bd83589f68237c11aaa890424d8a7c6d58debd381e26ae496cae404f69ca3` | every word form expanded from the .dic and .aff files (affix expansion) — part of `tagsag-lv.txt` |
-| `tagsag-lv.txt.part2.gz` | 13356000 | `62e8b9751aafe8839878698d34625d5f3dcf98c46fde5b49b320417cf83b5028` | every word form expanded from the .dic and .aff files (affix expansion) — part of `tagsag-lv.txt` |
+| `tagsag-lv.txt.part1.gz` | 13033983 | `f85bd83589f68237c11aaa890424d8a7c6d58debd381e26ae496cae404f69ca3` | every word form merged from the Tēzaurs.lv ispell word list and the <orth> fields of the Tēzaurs.lv wordforms_tei file (NFC, without forms containing spaces, unique) — part of `tagsag-lv.txt` |
+| `tagsag-lv.txt.part2.gz` | 13356000 | `62e8b9751aafe8839878698d34625d5f3dcf98c46fde5b49b320417cf83b5028` | every word form merged from the Tēzaurs.lv ispell word list and the <orth> fields of the Tēzaurs.lv wordforms_tei file (NFC, without forms containing spaces, unique) — part of `tagsag-lv.txt` |
 
 `tagsag-lv.txt` is split into 2 parts for GitHub’s 25 MiB browser limit. To rebuild it: `gzip -dc tagsag-lv.txt.part1.gz tagsag-lv.txt.part2.gz > tagsag-lv.txt` — its sha256 is `5d555618be049a939d1ae91a37d3130f510f3a99da72265d514c10e7e532d484`.
 
@@ -32,8 +32,9 @@ The CC BY-SA licence asks that the files used and the files made from them be av
 | `kisbetus-lv.txt.meta.json` | 1425 | `2fec81e776e0bfb394f7f194934b0002bd3f7790618bb420d8019d5cb17e31ff` | build record of the file above (JSON) |
 | `lv.typd` | 12894208 | `273edbba1928aaab9805c6a5f8c29f255e1bb761987e09b0839f848ea8716f14` | the dictionary file exactly as it ships in the app (binary) |
 | `lv.typd.meta.json` | 1246 | `92fd4e300e54dc955bbe6b53c796d7cb19460e816941bb08fd13662cfa3c69c0` | build record of the file above (JSON) |
+| `ketnyelv-lv.tsv` | 57779 | `1b4cbd99f487665513ef4ed3619be3e5aa5ffc31d93c40eeebb765948482f41e` | words of this language that the keyboard must (`ved`) or must not (`javit`) keep while two languages are on; one line per other language (language, tab, kind, tab, words) |
 
-`lv.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/lv.typd` in TypEvent, commit `27f4b788`).
+`lv.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/lv.typd` in TypEvent, commit `589da0af`).
 
 ## Recipe
 
@@ -41,6 +42,7 @@ The CC BY-SA licence asks that the files used and the files made from them be av
 2. `python3 tools/nyelvi_tabla.py --nyelv lv --tagsag nyers/nyelvek/lv/kimenet2/tagsag-lv.txt --tagsag-alak sima --tagsag-fejlec 0 --rangsor nyers/nyelvek/lv/kimenet1/korpusz-lv-leipzig-szurt.tsv --ki nyers/nyelvek/lv/kimenet2/lv-l1.tsv`
 3. `python3 tools/nyelvi_kisbetus.py … (the list and its build record: kisbetus-lv.txt.meta.json)`
 4. `python3 tools/typd_konverter.py … (the build record: lv.typd.meta.json)`
+5. `python3 tools/ketnyelv_lista_kapu.py … (the words of ketnyelv-lv.tsv, selected from lv.typd)`
 
 The tools named here belong to TypEvent and are not published; the commands and the build records are here so that every step and every file version can be checked.
 

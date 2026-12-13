@@ -18,10 +18,11 @@ We publish the exact files we used (MPL 2.0, section 3.2(a)), and for reference 
 
 | file | bytes | sha256 | what it is |
 |---|---|---|---|
-| `hu.typd.gz` | 9066036 | `87f26f71f1577bd88906f2160720134efb784a5a83331281e31ba91a57469aec` | the dictionary file exactly as it ships in the app (binary); gzip-compressed for GitHub’s 25 MiB browser limit — unpacked, its sha256 is `fa89a15bed8c8d92f5f580b9c6c3176022b238364a58e371ec48f9e73fc286bd` |
-| `hu.typd.meta.json` | 1907 | `49cee54b3b817e79d80f3e803544e9e52702f3f08590db6102a6fcb740a8d862` | build record of the file above (JSON) |
+| `hu.typd.gz` | 9482602 | `53524166d4917826102bccb073b9cd076c9183672125f7c1237845a4c7c0dad6` | the dictionary file exactly as it ships in the app (binary); gzip-compressed for GitHub’s 25 MiB browser limit — unpacked, its sha256 is `4a7a6b47760def6c772c3f061afd57b826798d926c7018f360cbe5ff7d7157e5` |
+| `hu.typd.meta.json` | 3141 | `24a9695819e60e5931b13bc780f64092ca042d7d0ffb5e75444d7e50c5e0faf3` | build record of the file above (JSON) |
+| `ketnyelv-hu.tsv` | 43088 | `cdfc35d3d73bb915e8cac3a64af81e1bbb53a05c58d524977bdc590eee1f4ac4` | words of this language that the keyboard must (`ved`) or must not (`javit`) keep while two languages are on; one line per other language (language, tab, kind, tab, words) |
 
-`hu.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/hu.typd` in TypEvent, commit `27f4b788`).
+`hu.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/hu.typd` in TypEvent, commit `589da0af`).
 
 ## Recipe
 

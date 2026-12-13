@@ -2,8 +2,8 @@
   "forras_tabla": "k27.tsv",
   "forras_dump_sha256": "acc3e6b593e345295c5559138ec02a88dba429b6fe1da88f31c93ddf7761cbd1",
   "meret": 671283,
-  "bajt": 31703040,
-  "crc32": "0x59bff6e2",
+  "bajt": 32721950,
+  "crc32": "0x029e7a6d",
   "csomopont": 811119,
   "bigram_forras": "korpusz-tiszta-k21.bigram.tsv",
   "bigram_forras_sha256": "3c7ef472e945693be79a33f6cfc65fc6f89dfc16adec5c312f5f65707c522ed8",
@@ -68,10 +68,32 @@
     "vizen",
     "váda"
   ],
-  "al_verzio": 4,
+  "al_verzio": 7,
   "motor_kovetelmeny": {
-    "al_verzio_legalabb": 2
+    "al_verzio_legalabb": 6
   },
   "szallithato": true,
-  "_megjegyzes": "A szallithato=false EGY dolgot jelent: a keruloendo jeloles nem futott le (M10). A keruloendo lista TARTALMA sehol nem szerepel, csak a darabszam. (A generalt alakok 2026-08-23 ota NEM tiltjak a szallitast: a motor olvassa a `generalt` bitet, es az autokorrekciobol kizarja — D14.)"
+  "_megjegyzes": "A szallithato=false EGY dolgot jelent: a keruloendo jeloles nem futott le (M10). A keruloendo lista TARTALMA sehol nem szerepel, csak a darabszam. (A generalt alakok 2026-08-23 ota NEM tiltjak a szallitast: a motor olvassa a `generalt` bitet, es az autokorrekciobol kizarja — D14.)",
+  "trigram_forras": "trigram-l-v3000-2.tsv",
+  "trigram_forras_sha256": "9df3cc024e4fc85a7bd2dd9ae985f028e7525a76609be37270a56817ad674502",
+  "trigram_lista_sha256": "f0924d08dbeb7397f5fc43c7da0bb5d0303a33d04b359b100c24f5eb7c1c9f44",
+  "trigram_elozmeny_kuszob": null,
+  "trigram_m": 5,
+  "trigram_metszes": "nyereseg",
+  "trigram_plafon": 4000000,
+  "trigram_osztaly_szolista_sha256": "2aa9c8382c006c2872548e2451235011add29e18a3580a4a9626dbb5ebef8f35",
+  "trigram_gyakori": 3000,
+  "trigram_veg": 2,
+  "trigram_sor": 36165,
+  "trigram_tetel": 78267,
+  "trigram_bajt": 915614,
+  "trigram_keruloendo_forras": "keruloendo.atnezett-34.txt",
+  "trigram_keruloendo_sha256": "0e85c906039af93413d1457282dbe5185d1a9d3f3a858bf2c94d850462f64e86",
+  "sha256": "4a7a6b47760def6c772c3f061afd57b826798d926c7018f360cbe5ff7d7157e5",
+  "listan_kivul_forras": "hu-listan-kivul.txt",
+  "listan_kivul_forras_sha256": "e1a698c9e88bf713dc9f708c63bbcbce369a10ea840fe1c5ae4c81c57532f4cb",
+  "listan_kivul_szabaly": "C2: hunspell hu_HU -G, a kisbetus, nagy kezdobetus, csupa nagy vagy ponttal zart alak elfogadva = a listan van (tools/listan_kivul_lista.py)",
+  "listan_kivul_jelolt": 14268,
+  "listan_kivul_bajt": 101406,
+  "listan_kivul_offset": 32620544
 }

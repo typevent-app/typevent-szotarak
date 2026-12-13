@@ -19,20 +19,22 @@ The CC BY-SA licence asks that the files used and the files made from them be av
 
 | file | bytes | sha256 | what it is |
 |---|---|---|---|
-| `cs-alakok-5.txt` | 3331502 | `51f8c9a20b9619f3a03ac796d01089d2613baa5328b59fdc7917408dae1b34c0` | every word form expanded from the .dic and .aff files (affix expansion) |
+| `cs-alakok-5.txt` | 3331502 | `51f8c9a20b9619f3a03ac796d01089d2613baa5328b59fdc7917408dae1b34c0` | every word form merged from MULTEXT-East wfl-cs, the Wikidata Czech lexemes (without those of unknown or ASSČ origin), UniMorph ces and the forms attested in the two ranking corpora; lower-cased, NFC, unique |
 | `cs-alakok-5.txt.meta.json` | 2134 | `f14a766049b08884ffcb99c9b699db0024d782b60985a90f11f5d9f169e79cf2` | build record of the file above (JSON) |
 | `cs-l1.tsv` | 2415698 | `2901b1a575923389adaa4125f0942188392e865559358578c9f4f0105232a4e8` | the word forms that also occur in the ranking corpus, with their counts (word, tab, count) |
 | `cs-l1.tsv.meta.json` | 1984 | `6c69141c7216c3bdb69456f74bb9aae508f690256c7c4688a105fac30273bc68` | build record of the file above (JSON) |
 | `cs.typd` | 5718016 | `a7cc72fe0c07fab4b5ae0e6a225b94a03ec143e0cbd0348ae2316173740f44d8` | the dictionary file exactly as it ships in the app (binary) |
 | `cs.typd.meta.json` | 1230 | `e639c8e0043f6498a990f7b54625bd9c0909ab29e665628bee73100444df8999` | build record of the file above (JSON) |
+| `ketnyelv-cs.tsv` | 73047 | `af9130aaefc894f3ba9f3e57eda6cf78c63f57bf94c8ab9720ca0d8d5ca3597b` | words of this language that the keyboard must (`ved`) or must not (`javit`) keep while two languages are on; one line per other language (language, tab, kind, tab, words) |
 
-`cs.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/cs.typd` in TypEvent, commit `27f4b788`).
+`cs.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/cs.typd` in TypEvent, commit `589da0af`).
 
 ## Recipe
 
 1. `nyers/nyelvek/cs/eszkozok/cs_wikidata_tiszta.py (W'); a tobbi a recept 8. pontja szerint (Python, a lap szovegeben)`
 2. `python3 tools/nyelvi_tabla.py --nyelv cs --tagsag nyers/nyelvek/cs/cs-alakok-5.txt --tagsag-alak sima --tagsag-fejlec 0 --rangsor nyers/nyelvek/cs/korpusz-cs-leipzig-szurt.tsv --ki nyers/cs-l1.tsv`
 3. `python3 tools/typd_konverter.py … (the build record: cs.typd.meta.json)`
+4. `python3 tools/ketnyelv_lista_kapu.py … (the words of ketnyelv-cs.tsv, selected from cs.typd)`
 
 The tools named here belong to TypEvent and are not published; the commands and the build records are here so that every step and every file version can be checked.
 

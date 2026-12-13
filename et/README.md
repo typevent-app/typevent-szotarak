@@ -24,14 +24,16 @@ The GNU LGPL asks that the files used and the files made from them be available,
 | `et-l1.tsv.meta.json` | 1642 | `b0fc12378174096a590a3cbe117a96b1343eb005f6184bb7bd808f4004be8a87` | build record of the file above (JSON) |
 | `et.typd` | 10715136 | `078a3f306cbb52bb24eb84d13f4db3da017c0cb806843a40a8fc9f17d3532d25` | the dictionary file exactly as it ships in the app (binary) |
 | `et.typd.meta.json` | 1225 | `235eb1dd355dba45523ad4b3112ad46ac6cc27b5095ae5ed7295f9cfe30aff78` | build record of the file above (JSON) |
+| `ketnyelv-et.tsv` | 74513 | `10952f4c5469fc81d34ae9a0e4546267581e7375da80f4d70175981e15c76643` | words of this language that the keyboard must (`ved`) or must not (`javit`) keep while two languages are on; one line per other language (language, tab, kind, tab, words) |
 
-`et.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/et.typd` in TypEvent, commit `27f4b788`).
+`et.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/et.typd` in TypEvent, commit `589da0af`).
 
 ## Recipe
 
 1. `affix expansion of et_EE.dic with et_EE.aff — tools/nyelvi_kibontas.py`
 2. `python3 tools/nyelvi_tabla.py --nyelv et --tagsag nyers/nyelvek/et/et-alakok.txt --tagsag-alak sima --tagsag-fejlec 0 --rangsor nyers/nyelvek/et/korpusz-et-leipzig.tsv --ki nyers/et-l1.tsv`
 3. `python3 tools/typd_konverter.py … (the build record: et.typd.meta.json)`
+4. `python3 tools/ketnyelv_lista_kapu.py … (the words of ketnyelv-et.tsv, selected from et.typd)`
 
 The tools named here belong to TypEvent and are not published; the commands and the build records are here so that every step and every file version can be checked.
 

@@ -1,0 +1,5 @@
+# KISBETUS ALAKOK (sl) — docs/meres/nyelvek/szloven-elore-rogzitve.md 6.: L (tools/nyelvi_kisbetus.py, rang 20000, arany 0.80, min 20) unio S (Sloleks interjection, nem tulajdonnev, mondat kozben tobb kisbetus)
+brum
+novica
+opomba
+šifra

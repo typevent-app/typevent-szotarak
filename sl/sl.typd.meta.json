@@ -1,0 +1,33 @@
+{
+  "forras_tabla": "sl-l1.tsv",
+  "forras_dump_sha256": "7683666c2ab3613eba89a04508323d1ef571d000528ce76ed35d6afdd4748f8f",
+  "meret": 617504,
+  "bajt": 18857984,
+  "crc32": "0xa0f6a051",
+  "csomopont": 595768,
+  "bigram_forras": "korpusz-sl-szurt.bigram.tsv",
+  "bigram_forras_sha256": "01d46e4e85633e3463c898f92c539acdc4d98cc0f67c7bd21bb3afcb7cbbb5aa",
+  "bigram_kuszob": 10,
+  "bigram_korlat": 16,
+  "bigram_ekezetpar": false,
+  "bigram_sor": 20509,
+  "bigram_tetel": 119231,
+  "bigram_bajt": 1038144,
+  "keruloendo_forras": "keruloendo-sl.txt",
+  "keruloendo_jelolt": 374,
+  "generalt_forras": null,
+  "generalt_jelolt": 0,
+  "ekezethibas_forras": null,
+  "ekezethibas_beolvasva": 0,
+  "ekezethibas_kizart": 0,
+  "kisbetus_forras": "kisbetus-sl.txt",
+  "kisbetus_jelolt": 4,
+  "sajat_korpusz_forras": null,
+  "ekezethibas_nem_talalt": [],
+  "al_verzio": 4,
+  "motor_kovetelmeny": {
+    "al_verzio_legalabb": 2
+  },
+  "szallithato": true,
+  "_megjegyzes": "A szallithato=false EGY dolgot jelent: a keruloendo jeloles nem futott le (M10). A keruloendo lista TARTALMA sehol nem szerepel, csak a darabszam. (A generalt alakok 2026-08-23 ota NEM tiltjak a szallitast: a motor olvassa a `generalt` bitet, es az autokorrekciobol kizarja — D14.)"
+}

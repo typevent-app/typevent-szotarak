@@ -27,7 +27,7 @@ The Mozilla Public License 2.0 asks that the files used and the files made from 
 | `sr.typd` | 8847360 | `4810a78a03c8739a52fd066f38b5fc2e702ca4aacc3459f615f40cd82642038e` | the dictionary file exactly as it ships in the app (binary) |
 | `sr.typd.meta.json` | 1226 | `c098c36f845696b97fc84bc9d3b4cbde51bd9486196cac28ba6455ccc58883ce` | build record of the file above (JSON) |
 
-`sr.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/sr.typd` in TypEvent, commit `27f4b788`).
+`sr.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/sr.typd` in TypEvent, commit `589da0af`).
 
 ## Recipe
 

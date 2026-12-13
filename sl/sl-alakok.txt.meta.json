@@ -1,0 +1,12 @@
+{
+  "nev": "sl-alakok.txt",
+  "nyelv": "sl",
+  "mit": "a Sloleks 3.1 minden irasos alakja (orthography/form), 103 XML, MANUAL es AUTOMATIC, kisbetus, NFC — nyers/nyelvek/sl/eszkozok/sl_sloleks_kivonat.py (unzip -p folyam)",
+  "forras": "nyers/nyelvek/sl/Sloleks.3.1.zip (sha e53727a06b7b3a19)",
+  "licenc": "CC BY-SA 4.0 (a kiado lapja, clarin.si 11356/2080; a kiado levele, dontesek 6/yz)",
+  "alak": 2968121,
+  "recept": "docs/meres/nyelvek/szloven-elore-rogzitve.md 2.",
+  "sha256": "aabb5cc1f6b6defc9fabdef66fa1dfc06c25d43a705169094e497e801a120870",
+  "_megjegyzes": "2026-12-06, SZLOVEN ES HORVAT: a meta utolag irva (a 2026-11-13-i kivonat mellol hianyzott), a sha a lapon allo aabb5cc1-gyel egyezik.",
+  "parancs": "for each of the 103 XML files: unzip -p nyers/nyelvek/sl/Sloleks.3.1.zip Sloleks.3.1/<f>.xml | python3 -I nyers/nyelvek/sl/eszkozok/sl_sloleks_kivonat.py <f>.tsv; then the form column of all files (MANUAL and AUTOMATIC), lower-cased, NFC, unique"
+}

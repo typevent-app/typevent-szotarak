@@ -24,14 +24,16 @@ The Mozilla Public License 2.0 asks that the files used and the files made from 
 | `pt-l1.tsv.meta.json` | 1860 | `ff1a278a2d47960606f9ac2413f69067d9482b7b0daca6e02d427fbc5409886f` | build record of the file above (JSON) |
 | `pt.typd` | 5718016 | `f35e2fac0b822dfd893f38896c4ad611ffb9e76952de282f4f04b1d2019497c6` | the dictionary file exactly as it ships in the app (binary) |
 | `pt.typd.meta.json` | 1234 | `42056d7bb4f292a3e4c66d8a6d8915dca9929ae80695ca1a22a01f96c2eedc13` | build record of the file above (JSON) |
+| `ketnyelv-pt.tsv` | 113212 | `01760fc196f364d574a081e3a3aae8d6c008c34812d087498b504e56db846f1c` | words of this language that the keyboard must (`ved`) or must not (`javit`) keep while two languages are on; one line per other language (language, tab, kind, tab, words) |
 
-`pt.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/pt.typd` in TypEvent, commit `27f4b788`).
+`pt.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/pt.typd` in TypEvent, commit `589da0af`).
 
 ## Recipe
 
 1. `affix expansion of pt_PT.dic with pt_PT.aff — tools/nyelvi_kibontas.py`
 2. `python3 tools/nyelvi_tabla.py --nyelv pt --tagsag nyers/nyelvek/pt/pt-alakok.txt --tagsag-alak sima --tagsag-fejlec 0 --rangsor nyers/nyelvek/pt/kimenet1/korpusz-pt-leipzig-szurt.tsv --ki nyers/nyelvek/pt/kimenet1/pt-l1.tsv`
 3. `python3 tools/typd_konverter.py … (the build record: pt.typd.meta.json)`
+4. `python3 tools/ketnyelv_lista_kapu.py … (the words of ketnyelv-pt.tsv, selected from pt.typd)`
 
 The tools named here belong to TypEvent and are not published; the commands and the build records are here so that every step and every file version can be checked.
 

@@ -25,7 +25,7 @@ The GNU LGPL and The Mozilla Public License 2.0 asks that the files used and the
 | `el.typd` | 10993664 | `c55e88f53bbffc5cb23e2b395c121b8a002ea6f34f42a77ccae6841c6c8299e7` | the dictionary file exactly as it ships in the app (binary) |
 | `el.typd.meta.json` | 1234 | `f355255fc260dfe1f7631911d8350c7e67b914998f193064a985aaf4588e28bc` | build record of the file above (JSON) |
 
-`el.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/el.typd` in TypEvent, commit `27f4b788`).
+`el.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/el.typd` in TypEvent, commit `589da0af`).
 
 ## Recipe
 

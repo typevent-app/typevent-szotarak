@@ -1,0 +1,30 @@
+{
+  "nev": "sl-l1",
+  "nyelv": "sl",
+  "mit": "NYELVI alaptabla: tagsag ∩ rangsor — tools/nyelvi_tabla.py",
+  "tagsag_forras": "nyers/nyelvek/sl/sl-alakok.txt (2968121 kisbetus alak)",
+  "tagsag_licenc": "CC BY-SA 4.0 (Sloleks 3.1, CLARIN.SI)",
+  "rangsor_forras": "nyers/nyelvek/sl/korpusz-sl-leipzig-szurt.tsv (977051 sor)",
+  "rangsor_licenc": "CC BY (Leipzig Corpora Collection)",
+  "szabaly": "a rangsor-sor marad, ha a KISBETUS alakja a tagsagi halmazban van; eredeti kis/nagybetu es szam megy tovabb",
+  "tagsag_alak": "sima",
+  "tagsag_kodolas": "utf-8",
+  "tagsag_fejlec": 0,
+  "szokozos_tetel": "kihagy",
+  "szokozos_kihagyva": 0,
+  "nyers_sor": 617504,
+  "osszevont_tipus": 509930,
+  "nagybetus_sor": 271434,
+  "kiszurve_nem_tag": 359547,
+  "token_ossz": 31795083,
+  "forras_sha256": "7683666c2ab3613eba89a04508323d1ef571d000528ce76ed35d6afdd4748f8f",
+  "szarmazas": "tagsag: sl-alakok.txt; rangsor: korpusz-sl-leipzig-szurt.tsv. Csak tipus->szam, korpuszszoveg nem kerul at.",
+  "forrasmegjeloles": "tagsag: CC BY-SA 4.0 (Sloleks 3.1, CLARIN.SI); rangsor: CC BY (Leipzig Corpora Collection)",
+  "forras_reszletek": {
+    "sl-alakok.txt": "aabb5cc1f6b6defc9fabdef66fa1dfc06c25d43a705169094e497e801a120870",
+    "korpusz-sl-leipzig-szurt.tsv": "7683666c2ab3613eba89a04508323d1ef571d000528ce76ed35d6afdd4748f8f"
+  },
+  "parancs": "python3 tools/nyelvi_tabla.py --nyelv sl --tagsag nyers/nyelvek/sl/sl-alakok.txt --tagsag-alak sima --tagsag-fejlec 0 --rangsor nyers/nyelvek/sl/korpusz-sl-leipzig-szurt.tsv --ki nyers/sl-l1.tsv",
+  "sha256": "a8578d45d1b4cb0b6a30dfb24201924676e7e1cb006cf898582f89d301722da6",
+  "_megjegyzes": "Csak tipus->szam tabla. Szoveg, mondat, peldamondat NEM kerul ide (docs/licencek.md 6.1)."
+}

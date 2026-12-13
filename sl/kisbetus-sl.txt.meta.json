@@ -1,0 +1,19 @@
+{
+ "nev": "kisbetus-sl.txt",
+ "nyelv": "sl",
+ "eszkoz": "L unio S (a ket resz: tools/nyelvi_kisbetus.py)",
+ "recept": "docs/meres/nyelvek/szloven-elore-rogzitve.md 6.",
+ "L": "kisbetus-sl-L.txt",
+ "L_sha256": "ac7926ef1aad9afec8c250ea154fbf5a138c1d1f0e2b5385f94b946a3212f4bc",
+ "S": [
+  "brum"
+ ],
+ "S_szabaly": "S: a Sloleks 3.1 interjection szava, nem tulajdonnev, ha a mondatfajlokban mondat kozben tobb a kisbetus elofordulasa (tools/nyelvi_kisbetus.py, a jelolt-lista: kisbetus-sl-tag.txt)",
+ "S_jelolt": "kisbetus-sl-tag.txt",
+ "S_jelolt_sha256": "dd3253178eefa481c43ab48e8820e18fcadd76c6572f0f5135cb5cca3885e764",
+ "S_ellenorzes": "brum: a Sloleks.3.1-ben <category>interjection</category>; a kisbetus-sl-tag.txt 117. sora: 1 kisbetus / 0 nagybetus",
+ "licenc": "Sloleks 3.1, CC BY-SA 4.0 (docs/licencek.md L53)",
+ "utolag_rogzitve": "2026-12-13, KIADAS 1.1 PAPIROK: a lista a 2026-12-06-i SZLOVEN ES HORVAT szalban keszult meta nelkul; ez a rekord utolag irja le. Ellenorizve: a lista = L unio S, es S resze a jelolt-listanak.",
+ "alak": 4,
+ "sha256": "16fe30a3643f8a0f89b335aa3eded81340419eeff1dee7c507357e8433f0754c"
+}

@@ -17,7 +17,7 @@ The GNU LGPL and The CC BY-SA licence asks that the files used and the files mad
 
 | file | bytes | sha256 | what it is |
 |---|---|---|---|
-| `it-alakok.txt` | 4811538 | `72e5d4750176086814347d0aa58bb72e65a154840ff6b3de049514d131f5d9d8` | every word form expanded from the .dic and .aff files (affix expansion) |
+| `it-alakok.txt` | 4811538 | `72e5d4750176086814347d0aa58bb72e65a154840ff6b3de049514d131f5d9d8` | every word form of Morph-it! 0.48 (the first column of morph-it_048.txt, converted from ISO-8859-1 to UTF-8, unique lines) |
 | `it-alakok.txt.meta.json` | 842 | `a34d25ab34322debbd7387809268f0dab2d27278753d949d2f1625e1a42d5441` | build record of the file above (JSON) |
 | `it-l1.tsv` | 2204306 | `9b487fb53b6372c5900b6e83cf62d8277c49c3cdc0fd6cab362d105ac53696b1` | the word forms that also occur in the ranking corpus, with their counts (word, tab, count) |
 | `it-l1.tsv.meta.json` | 1851 | `644e135cacd0dbc2b0dfe5a492db8bc6804fe534f3c571166f2cdbbf477b78f9` | build record of the file above (JSON) |
@@ -27,8 +27,9 @@ The GNU LGPL and The CC BY-SA licence asks that the files used and the files mad
 | `ekezethibas-it.txt.meta.json` | 2279 | `28a9d44f53877063e3c283dedb15c503785c30db3dade16e4d0c8712165e24cf` | build record of the file above (JSON) |
 | `it.typd` | 6815744 | `23b9773396e6a5e8f560fd951ab6a61c858160eddc0fe1ac1f11e871bb26b2cc` | the dictionary file exactly as it ships in the app (binary) |
 | `it.typd.meta.json` | 1265 | `c9c11dfba8c6275d5ccf50f26a25501cf705e22120f6c318ec4fa612dc217067` | build record of the file above (JSON) |
+| `ketnyelv-it.tsv` | 117183 | `1b22018b08829b002b7c9b2abbed57ca3d83837b9d44e796055eea4581eac8f0` | words of this language that the keyboard must (`ved`) or must not (`javit`) keep while two languages are on; one line per other language (language, tab, kind, tab, words) |
 
-`it.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/it.typd` in TypEvent, commit `27f4b788`).
+`it.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/it.typd` in TypEvent, commit `589da0af`).
 
 ## Recipe
 
@@ -37,6 +38,7 @@ The GNU LGPL and The CC BY-SA licence asks that the files used and the files mad
 3. `python3 tools/nyelvi_kisbetus.py … (the list and its build record: kisbetus-it.txt.meta.json)`
 4. `python3 tools/nyelvi_ekezethibas.py … (the list and its build record: ekezethibas-it.txt.meta.json)`
 5. `python3 tools/typd_konverter.py … (the build record: it.typd.meta.json)`
+6. `python3 tools/ketnyelv_lista_kapu.py … (the words of ketnyelv-it.tsv, selected from it.typd)`
 
 The tools named here belong to TypEvent and are not published; the commands and the build records are here so that every step and every file version can be checked.
 

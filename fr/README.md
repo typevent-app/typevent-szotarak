@@ -24,14 +24,16 @@ The Mozilla Public License 2.0 asks that the files used and the files made from 
 | `fr-l1.tsv.meta.json` | 1640 | `b6450ca78e58fe14ab82756d3d3dd3611e44a0aa9d49a94a486708973931bcfe` | build record of the file above (JSON) |
 | `fr.typd` | 7110656 | `39153c432c734aef6c9b302d40be809e50a4d3b7a0b67b0a1c648e992f7afa08` | the dictionary file exactly as it ships in the app (binary) |
 | `fr.typd.meta.json` | 1229 | `ca5edb8812377411e01bf9945491993914527d2195abaadb15eabee191895b86` | build record of the file above (JSON) |
+| `ketnyelv-fr.tsv` | 118657 | `6a168388955dfdf98d92d4a5d083580527298fb4839262cecf7e9321a6bd4dcb` | words of this language that the keyboard must (`ved`) or must not (`javit`) keep while two languages are on; one line per other language (language, tab, kind, tab, words) |
 
-`fr.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/fr.typd` in TypEvent, commit `27f4b788`).
+`fr.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/fr.typd` in TypEvent, commit `589da0af`).
 
 ## Recipe
 
 1. `affix expansion of fr.dic with fr.aff — tools/nyelvi_kibontas.py`
 2. `python3 tools/nyelvi_tabla.py --nyelv fr --tagsag nyers/nyelvek/fr/fr-alakok.txt --tagsag-alak sima --tagsag-fejlec 0 --rangsor nyers/nyelvek/fr/korpusz-fr-leipzig.tsv --ki nyers/fr-l1.tsv`
 3. `python3 tools/typd_konverter.py … (the build record: fr.typd.meta.json)`
+4. `python3 tools/ketnyelv_lista_kapu.py … (the words of ketnyelv-fr.tsv, selected from fr.typd)`
 
 The tools named here belong to TypEvent and are not published; the commands and the build records are here so that every step and every file version can be checked.
 

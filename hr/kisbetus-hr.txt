@@ -1,0 +1,7 @@
+# KISBETUS ALAKOK (hr) — L (tools/nyelvi_kisbetus.py, rang 20000, arany 0.80, min 20) unio S (hrLex I, Np nelkul, mondat kozben tobb kisbetus)
+# docs/meres/nyelvek/horvat-elore-rogzitve.md 4.
+ajme
+informativno
+napomena
+podsjetimo
+tag

@@ -24,14 +24,16 @@ The Mozilla Public License 2.0 asks that the files used and the files made from 
 | `sk-l1.tsv.meta.json` | 1643 | `132bfbcd846cce8f243c214d6e5899ab4686bdbe35c6884fff591867cbf0cfe9` | build record of the file above (JSON) |
 | `sk.typd` | 12648448 | `76c7cddba0b3eaf2cfbb1f0c3be73eee5a3ddcfe1efb73f3993bb72c4e44d150` | the dictionary file exactly as it ships in the app (binary) |
 | `sk.typd.meta.json` | 1225 | `c51eb25e6882328ebe8ee540f3452140d0e57dcd1c24860badf979114552598f` | build record of the file above (JSON) |
+| `ketnyelv-sk.tsv` | 111171 | `deba16752427b40a7ccfd89dc66116d0c60ac66631830d4a776c611ff57b8920` | words of this language that the keyboard must (`ved`) or must not (`javit`) keep while two languages are on; one line per other language (language, tab, kind, tab, words) |
 
-`sk.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/sk.typd` in TypEvent, commit `27f4b788`).
+`sk.typd` is byte-identical to the file in the app (`TypEvent/TypEventExtension/Szotarak/sk.typd` in TypEvent, commit `589da0af`).
 
 ## Recipe
 
 1. `affix expansion of sk_SK.dic with sk_SK.aff — tools/nyelvi_kibontas.py`
 2. `python3 tools/nyelvi_tabla.py --nyelv sk --tagsag nyers/nyelvek/sk/sk-alakok.txt --tagsag-alak sima --tagsag-fejlec 0 --rangsor nyers/nyelvek/sk/korpusz-sk-leipzig.tsv --ki nyers/sk-l1.tsv`
 3. `python3 tools/typd_konverter.py … (the build record: sk.typd.meta.json)`
+4. `python3 tools/ketnyelv_lista_kapu.py … (the words of ketnyelv-sk.tsv, selected from sk.typd)`
 
 The tools named here belong to TypEvent and are not published; the commands and the build records are here so that every step and every file version can be checked.
 
